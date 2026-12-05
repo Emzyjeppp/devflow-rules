@@ -347,6 +347,24 @@
         </div>
       </div>
 
+      <!-- Card 7: token-saver -->
+      <div class="bg-slate-900/60 border border-slate-800 hover:border-slate-700 rounded-xl p-6 transition flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between mb-4">
+            <span class="text-xs font-mono font-semibold text-emerald-400 bg-emerald-950/60 px-2.5 py-1 rounded border border-emerald-800/40">token-saver</span>
+            <span class="text-xs text-slate-500 font-mono">Optimization</span>
+          </div>
+          <h3 class="text-base font-bold text-white mb-2">Token Saver</h3>
+          <p class="text-xs text-slate-400 leading-relaxed mb-4">
+            Minimizes token and quota consumption for Gemini 4 Hydrogen and Gemini Plus via scoped reads, filtered outputs, TOON serialization, and semantic caching.
+          </p>
+        </div>
+        <div class="border-t border-slate-800/80 pt-4 flex items-center justify-between text-xs text-slate-400">
+          <span>Hydrogen &amp; Context</span>
+          <button onclick="showSkillModal('token-saver')" class="text-emerald-400 hover:text-emerald-300 font-medium">Details &rarr;</button>
+        </div>
+      </div>
+
     </div>
   </section>
 
@@ -578,6 +596,17 @@
           <p><strong>Replacements:</strong> Inline SVG icons with currentColor, text badges with CSS styling, standard markdown bullets.</p>
           <div class="bg-slate-950 p-3 rounded-lg border border-slate-800 font-mono text-xs">
             npx github:Emzyjeppp/devflow-rules add no-emoji
+          </div>
+        `
+      },
+      'token-saver': {
+        title: 'Token Saver (Gemini 4 Hydrogen & Gemini Plus)',
+        badge: 'token-saver',
+        content: `
+          <p><strong>Core Rules:</strong> Scoped line reads, filtered terminal outputs, zero-fluff responses, and ignoring lockfiles/build artifacts.</p>
+          <p><strong>Hydrogen &amp; Compression:</strong> Low thinking level, Batch/Flex tiers, Context Caching, max_output_tokens &lt; 32K, TOON serialization, prose-only compression, and semantic caching.</p>
+          <div class="bg-slate-950 p-3 rounded-lg border border-slate-800 font-mono text-xs">
+            npx github:Emzyjeppp/devflow-rules add token-saver
           </div>
         `
       }
