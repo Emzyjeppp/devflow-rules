@@ -134,6 +134,7 @@ devflow-rules/
 | `commit-nyancodeid` | Standardized Git commit message conventions adapted from nyancodeid guidelines. | [skills/commit-nyancodeid/SKILL.md](skills/commit-nyancodeid/SKILL.md) |
 | `humanize-writing` | Natural, concise, and non-artificial writing guidelines for technical and UI communication. | [skills/humanize-writing/SKILL.md](skills/humanize-writing/SKILL.md) |
 | `no-emoji` | Rules prohibiting decorative symbols and emojis, with inline SVG and text-badge alternatives. | [skills/no-emoji/SKILL.md](skills/no-emoji/SKILL.md) |
+| `token-saver` | Token-saving scheme and Gemini 4 Hydrogen / Gemini Plus optimization rules. | [skills/token-saver/SKILL.md](skills/token-saver/SKILL.md) |
 
 ---
 
