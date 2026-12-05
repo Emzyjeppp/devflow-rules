@@ -69,6 +69,7 @@ irm https://raw.githubusercontent.com/Emzyjeppp/devflow-rules/main/install.ps1 |
 5. **Structured Commit Messages**: Maintain conventional semantic commit formats with standard types, scopes, subjects, and clear change descriptions.
 6. **Natural and Factual Language**: Eliminate artificial AI writing clichés and maintain precise, active, and factual technical communication.
 7. **Zero-Emoji Discipline**: Avoid emojis and decorative symbols in code, user interfaces, commit messages, and documentation.
+8. **Token-Saving Discipline**: Minimize token and context consumption with scoped reads, filtered terminal outputs, compact serialization (TOON), and Gemini 4 Hydrogen / Gemini Plus optimizations.
 
 ---
 
@@ -184,6 +185,7 @@ The rules and skills in this repository are adapted from the following open refe
 - **nyancodeid Commit Guidelines**: Conventional commit message structure by nyancodeid ([Gist nyancodeid](https://gist.github.com/nyancodeid/63f19941c81252bb0cca9c14497cf9f7)).
 - **Humanize Pro**: Natural language writing and AI-tell removal guide by msdanyg ([msdanyg/humanize-pro](https://github.com/msdanyg/humanize-pro)).
 - **Zero-Emoji Discipline**: Standards for symbol-free interfaces and codebases.
+- **Token-Saving Discipline**: Guidelines for minimal context bloat, filtered outputs, and Gemini 4 Hydrogen cost/quota optimization.
 
 ---
 
