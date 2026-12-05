@@ -116,7 +116,9 @@ devflow-rules/
     |       |-- prd.md
     |       |-- rules.md
     |       `-- techstack.md
-    `-- ponytail-lean/
+    |-- ponytail-lean/
+    |   `-- SKILL.md
+    `-- token-saver/
         `-- SKILL.md
 ```
 
