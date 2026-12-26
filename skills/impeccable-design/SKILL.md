@@ -38,6 +38,22 @@ Apply these focused adjustments when refining interfaces:
 - **Harden**: Add edge-case handling for long text truncation, dynamic empty states, and viewport resizing.
 - **Polish**: Align border radiuses, standardize spacing tokens, and verify interaction states (hover, focus, active).
 
+## Motion Polish Rules
+
+- **Animate GPU-Friendly Properties Only**: Restrict transitions to `transform` and `opacity`; avoid animating layout properties (`width`, `height`, `top`, `left`).
+- **Fast & Purposeful Timing**: Keep UI micro-interactions between `150ms–250ms` with clean `ease-out` / `cubic-bezier` curves; never use gratuitous bounce.
+- **Reduced Motion**: Always honor `@media (prefers-reduced-motion: reduce)` by disabling or minimizing non-essential motion.
+
+## Dashboard, Tables & Forms
+
+- **Tabular Numerals**: Use `font-variant-numeric: tabular-nums` for metrics, prices, counts, and table columns so numbers align cleanly.
+- **Clean Data Tables**: Keep cell padding consistent, right-align numeric columns, left-align text, and avoid heavy zebra striping or excessive gridlines.
+- **Structured Forms**: Pair every input with a visible label, group related fields logically, and display inline validation near the offending field.
+
+## Self-Review & Taste Audit
+
+- **Pre-Ship Sloplint**: Audit generated UI against real product references before shipping—flag generic hero sections, placeholder copy, and inconsistent spacing tokens.
+
 ## Quick Verification Checklist
 
 - [ ] Typography fits the product personality rather than generic defaults.
