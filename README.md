@@ -131,7 +131,7 @@ devflow-rules/
 |---|---|---|
 | project-starter | Master foundation template with bundled markdown documents to structure new web projects correctly before coding. | [skills/project-starter/SKILL.md](skills/project-starter/SKILL.md) |
 | `dealtech-ui` | Guidance on selecting and adapting concrete UI components based on element, section, and page hierarchies. | [skills/dealtech-ui/SKILL.md](skills/dealtech-ui/SKILL.md) |
-| `impeccable-design` | Frontend design guidance eliminating AI UI clichés, overused fonts, and nested card layouts. | [skills/impeccable-design/SKILL.md](skills/impeccable-design/SKILL.md) |
+| `impeccable-design` | UI, motion polish, dashboard/table/form rules, and pre-ship sloplint audits eliminating AI clichés. | [skills/impeccable-design/SKILL.md](skills/impeccable-design/SKILL.md) |
 | `devflow-orchestrator` | 8-phase development workflow orchestration from initial requirements (PRD) to release. | [skills/devflow-orchestrator/SKILL.md](skills/devflow-orchestrator/SKILL.md) |
 | `ponytail-lean` | Anti-overengineering rules, YAGNI enforcement, and standard library prioritization. | [skills/ponytail-lean/SKILL.md](skills/ponytail-lean/SKILL.md) |
 | `commit-nyancodeid` | Standardized Git commit message conventions adapted from nyancodeid guidelines. | [skills/commit-nyancodeid/SKILL.md](skills/commit-nyancodeid/SKILL.md) |
